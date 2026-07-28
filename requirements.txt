@@ -1,0 +1,11 @@
+# Runtime dependencies for the live scanner / networked pieces
+# (binance_public.py, scanner_app.py).
+aiohttp>=3.9.0
+websockets>=12.0
+
+# Used by the CLI-facing pieces for nicer console output.
+rich>=13.0.0
+colorama>=0.4.6
+
+# Testing
+pytest>=7.4.0
